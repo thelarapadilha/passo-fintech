@@ -6,247 +6,388 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Passo | Controle Financeiro</title>
+    <title>Passo | Minhas finanças</title>
 
     <link rel="stylesheet" href="tailwind.css">
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body class="min-h-screen">
+<body>
 
-    <header class="border-b border-slate-800">
-        <div class="max-w-6xl mx-auto px-4 py-5 flex items-center gap-3">
+    <div class="flex flex-col lg:flex-row min-h-screen">
 
-            <div class="logo">P</div>
+        <!-- Menu lateral -->
 
-            <div>
-                <h1 class="text-2xl font-bold">Passo</h1>
-                <p class="text-sm text-slate-400">
-                    Seu assistente pessoal
-                </p>
-            </div>
+        <aside class="sidebar flex flex-col shrink-0 p-4 lg:w-[204px] lg:min-h-screen lg:pt-8">
 
-        </div>
-    </header>
+            <div class="marca">
 
-    <main class="max-w-6xl mx-auto px-4 py-8">
+                <div class="flex items-center gap-2">
 
-        <!-- Visão geral financeira -->
+                    <svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="logoGradiente" x1="0" y1="1" x2="1" y2="0">
+                                <stop offset="0%" stop-color="#7545ff"/>
+                                <stop offset="100%" stop-color="#19efb0"/>
+                            </linearGradient>
+                        </defs>
 
-        <section class="mb-8">
+                        <path
+                            d="M45 5H27C13 5 3 13 3 24C3 35 11 42 22 42C36 42 46 32 46 19L36 24C35 30 30 33 23 33C17 33 12 29 12 24C12 18 18 14 27 14H32C39 14 43 10 45 5Z"
+                            fill="url(#logoGradiente)"/>
+                    </svg>
 
-            <p class="text-emerald-400 text-sm mb-2">
-                Controle financeiro
-            </p>
-
-            <h2 class="text-3xl font-bold mb-2">
-                Visão geral
-            </h2>
-
-            <p class="text-slate-400 mb-6">
-                Acompanhe suas finanças em um só lugar.
-            </p>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-
-                <article class="card destaque">
-                    <h3 class="text-sm mb-3">
-                        Saldo disponível
-                    </h3>
-
-                    <p class="text-3xl font-bold">
-                        R$ 2.500,00
-                    </p>
-
-                    <p class="text-sm mt-3">
-                        Saldo do mês
-                    </p>
-                </article>
-
-                <article class="card">
-                    <h3 class="text-sm text-slate-400 mb-3">
-                        Receitas
-                    </h3>
-
-                    <p class="text-3xl font-bold text-emerald-400">
-                        R$ 3.000,00
-                    </p>
-
-                    <p class="text-sm text-slate-400 mt-3">
-                        Entradas do mês
-                    </p>
-                </article>
-
-                <article class="card">
-                    <h3 class="text-sm text-slate-400 mb-3">
-                        Despesas
-                    </h3>
-
-                    <p class="text-3xl font-bold text-rose-400">
-                        R$ 500,00
-                    </p>
-
-                    <p class="text-sm text-slate-400 mt-3">
-                        Saídas do mês
-                    </p>
-                </article>
-
-            </div>
-
-        </section>
-
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-
-            <!-- Movimentações financeiras -->
-
-            <section class="card lg:col-span-2">
-
-                <h2 class="text-xl font-semibold mb-2">
-                    Últimas movimentações
-                </h2>
-
-                <p class="text-sm text-slate-400 mb-6">
-                    Entradas e saídas recentes.
-                </p>
-
-                <table class="w-full text-left text-sm">
-
-                    <thead>
-                        <tr class="text-slate-400 border-b border-slate-700">
-                            <th scope="col" class="py-3">
-                                Descrição
-                            </th>
-
-                            <th scope="col" class="hidden sm:table-cell py-3">
-                                Categoria
-                            </th>
-
-                            <th scope="col" class="py-3 text-right">
-                                Valor
-                            </th>
-                        </tr>
-                    </thead>
-
-                    <tbody>
-
-                        <tr class="border-b border-slate-800">
-                            <td class="py-4">
-                                Salário
-
-                                <span class="block sm:hidden text-xs text-slate-400">
-                                    Receita
-                                </span>
-                            </td>
-
-                            <td class="hidden sm:table-cell text-slate-400">
-                                Receita
-                            </td>
-
-                            <td class="text-right text-emerald-400 font-semibold whitespace-nowrap">
-                                + R$ 3.000,00
-                            </td>
-                        </tr>
-
-                        <tr class="border-b border-slate-800">
-                            <td class="py-4">
-                                Supermercado
-
-                                <span class="block sm:hidden text-xs text-slate-400">
-                                    Alimentação
-                                </span>
-                            </td>
-
-                            <td class="hidden sm:table-cell text-slate-400">
-                                Alimentação
-                            </td>
-
-                            <td class="text-right text-rose-400 font-semibold whitespace-nowrap">
-                                - R$ 350,00
-                            </td>
-                        </tr>
-
-                        <tr>
-                            <td class="py-4">
-                                Transporte
-
-                                <span class="block sm:hidden text-xs text-slate-400">
-                                    Mobilidade
-                                </span>
-                            </td>
-
-                            <td class="hidden sm:table-cell text-slate-400">
-                                Mobilidade
-                            </td>
-
-                            <td class="text-right text-rose-400 font-semibold whitespace-nowrap">
-                                - R$ 150,00
-                            </td>
-                        </tr>
-
-                    </tbody>
-
-                </table>
-
-            </section>
-
-            <!-- Objetivo financeiro -->
-
-            <section class="card">
-
-                <h2 class="text-xl font-semibold mb-2">
-                    Meu objetivo
-                </h2>
-
-                <p class="text-sm text-slate-400 mb-6">
-                    Acompanhe sua evolução financeira.
-                </p>
-
-                <div class="meta">
-
-                    <span class="text-xs text-emerald-400">
-                        META FINANCEIRA
-                    </span>
-
-                    <h3 class="font-semibold mt-2 mb-4">
-                        Reserva de emergência
-                    </h3>
-
-                    <p class="text-2xl font-bold">
-                        R$ 2.000,00
-                    </p>
-
-                    <p class="text-sm text-slate-400 mb-4">
-                        Meta de R$ 5.000,00
-                    </p>
-
-                    <progress
-                        value="2000"
-                        max="5000"
-                        aria-label="Progresso da reserva de emergência">
-                    </progress>
-
-                    <div class="flex justify-between text-sm mt-2">
-                        <span class="text-slate-400">
-                            Progresso
-                        </span>
-
-                        <span class="text-emerald-400 font-semibold">
-                            40%
-                        </span>
-                    </div>
+                    <span class="logo-texto">passo</span>
 
                 </div>
 
+                <p class="text-xs mt-1">
+                    Seu assistente financeiro
+                </p>
+
+            </div>
+
+            <nav aria-label="Menu principal"
+                class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-1 gap-2 mt-7">
+
+                <div class="menu-item">
+                    <svg viewBox="0 0 24 24">
+                        <rect x="3" y="3" width="7" height="7" rx="1"/>
+                        <rect x="14" y="3" width="7" height="7" rx="1"/>
+                        <rect x="3" y="14" width="7" height="7" rx="1"/>
+                        <rect x="14" y="14" width="7" height="7" rx="1"/>
+                    </svg>
+
+                    <span>Visão geral</span>
+                </div>
+
+                <div class="menu-item">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="9"/>
+                        <circle cx="12" cy="12" r="5"/>
+                        <circle cx="12" cy="12" r="1"/>
+                    </svg>
+
+                    <span>Meu objetivo</span>
+                </div>
+
+                <div class="menu-item">
+                    <svg viewBox="0 0 24 24">
+                        <rect x="3" y="5" width="18" height="16" rx="2"/>
+                        <path d="M7 3V7M17 3V7M3 10H21"/>
+                    </svg>
+
+                    <span>Minha renda</span>
+                </div>
+
+                <div class="menu-item selecionado" aria-current="page">
+                    <svg viewBox="0 0 24 24">
+                        <rect x="3" y="4" width="18" height="16" rx="3"/>
+                        <path d="M3 9H21M7 15H11"/>
+                    </svg>
+
+                    <span>Despesas</span>
+                </div>
+
+                <div class="menu-item">
+                    <svg viewBox="0 0 24 24">
+                        <rect x="4" y="3" width="16" height="18" rx="2"/>
+                        <path d="M7 8L9 10L12 6M14 9H17M7 15L9 17L12 13M14 16H17"/>
+                    </svg>
+
+                    <span>Plano de ação</span>
+                </div>
+
+            </nav>
+
+            <!-- Perfil -->
+
+            <div class="perfil flex items-center gap-3 mt-5 lg:mt-auto">
+
+                <div class="avatar">
+                    VN
+                </div>
+
+                <div>
+                    <p class="nome-perfil">
+                        Vivian Nascimento
+                    </p>
+
+                    <p class="text-xs">
+                        Minha conta
+                    </p>
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- Conteúdo principal -->
+
+        <main class="flex-1 min-w-0 px-4 py-6 sm:px-6 lg:px-9 lg:pt-9">
+
+            <header class="cabecalho flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-5">
+
+                <div>
+
+                    <p class="breadcrumb">
+                        MINHAS FINANÇAS / DESPESAS
+                    </p>
+
+                    <h1 class="titulo-pagina mt-2">
+                        Resumo do seu mês
+                    </h1>
+
+                    <p class="text-sm mt-2">
+                        Veja quanto entrou, quanto saiu e quanto sobrou.
+                    </p>
+
+                </div>
+
+                <button type="button" class="seletor-mes" disabled>
+
+                    <svg viewBox="0 0 24 24">
+                        <rect x="3" y="5" width="18" height="16" rx="2"/>
+                        <path d="M7 3V7M17 3V7M3 10H21"/>
+                    </svg>
+
+                    <span>Outubro 2026</span>
+
+                    <svg class="seta-mes" viewBox="0 0 24 24">
+                        <path d="M6 9L12 15L18 9"/>
+                    </svg>
+
+                </button>
+
+            </header>
+
+            <!-- Resumo financeiro -->
+
+            <section aria-label="Resumo financeiro"
+                class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-7">
+
+                <article class="painel resumo">
+
+                    <h2 class="rotulo">
+                        RENDA MENSAL
+                    </h2>
+
+                    <p class="valor-resumo">
+                        R$ 4.500,00
+                    </p>
+
+                    <p class="text-xs">
+                        Valor informado por você
+                    </p>
+
+                </article>
+
+                <article class="painel resumo">
+
+                    <h2 class="rotulo">
+                        DESPESAS
+                    </h2>
+
+                    <p class="valor-resumo">
+                        R$ 2.850,00
+                    </p>
+
+                    <p class="text-xs">
+                        63% da renda mensal
+                    </p>
+
+                </article>
+
+                <article class="painel resumo">
+
+                    <h2 class="rotulo">
+                        SALDO DISPONÍVEL
+                    </h2>
+
+                    <p class="valor-resumo verde">
+                        R$ 1.650,00
+                    </p>
+
+                    <p class="text-xs">
+                        37% da renda mensal
+                    </p>
+
+                </article>
+
             </section>
 
-        </div>
+            <!-- Distribuição financeira e planejamento -->
 
-    </main>
+            <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,1.8fr)_minmax(0,1fr)] gap-5 mt-5">
 
-    <footer class="max-w-6xl mx-auto px-4 py-6 text-center text-sm text-slate-400">
-        <p>Passo — Controle financeiro pessoal</p>
-        <p class="text-xs mt-2">Projeto acadêmico FIAP</p>
-    </footer>
+                <!-- Gráfico de despesas -->
+
+                <section class="painel grafico">
+
+                    <h2 class="titulo-card">
+                        Para onde foi o dinheiro
+                    </h2>
+
+                    <p class="text-xs mt-1">
+                        Despesas e saldo de outubro
+                    </p>
+
+                    <div class="lista-gastos">
+
+                        <div class="linha-gasto">
+
+                            <span>Moradia</span>
+
+                            <progress
+                                class="barra-gasto"
+                                value="1400"
+                                max="4500"
+                                aria-label="Moradia">
+                            </progress>
+
+                            <strong>R$ 1.400</strong>
+
+                        </div>
+
+                        <div class="linha-gasto">
+
+                            <span>Alimentação</span>
+
+                            <progress
+                                class="barra-gasto"
+                                value="480"
+                                max="4500"
+                                aria-label="Alimentação">
+                            </progress>
+
+                            <strong>R$ 480</strong>
+
+                        </div>
+
+                        <div class="linha-gasto">
+
+                            <span>Contas</span>
+
+                            <progress
+                                class="barra-gasto"
+                                value="300"
+                                max="4500"
+                                aria-label="Contas">
+                            </progress>
+
+                            <strong>R$ 300</strong>
+
+                        </div>
+
+                        <div class="linha-gasto">
+
+                            <span>Transporte</span>
+
+                            <progress
+                                class="barra-gasto"
+                                value="270"
+                                max="4500"
+                                aria-label="Transporte">
+                            </progress>
+
+                            <strong>R$ 270</strong>
+
+                        </div>
+
+                        <div class="linha-gasto">
+
+                            <span>Outros</span>
+
+                            <progress
+                                class="barra-gasto"
+                                value="400"
+                                max="4500"
+                                aria-label="Outros gastos">
+                            </progress>
+
+                            <strong>R$ 400</strong>
+
+                        </div>
+
+                        <div class="linha-gasto">
+
+                            <span>Disponível</span>
+
+                            <progress
+                                class="barra-gasto"
+                                value="1650"
+                                max="4500"
+                                aria-label="Saldo disponível">
+                            </progress>
+
+                            <strong>R$ 1.650</strong>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- Objetivo e planejamento -->
+
+                <div class="flex flex-col gap-4">
+
+                    <section class="painel objetivo">
+
+                        <p class="rotulo">
+                            OBJETIVO PRINCIPAL
+                        </p>
+
+                        <h2 class="font-semibold mt-3">
+                            Reserva de emergência
+                        </h2>
+
+                        <p class="verde text-sm font-semibold mt-3">
+                            R$ 1.800 de R$ 6.000
+                        </p>
+
+                        <progress
+                            class="barra-meta mt-3"
+                            value="1800"
+                            max="6000"
+                            aria-label="Progresso da reserva de emergência">
+                        </progress>
+
+                        <p class="text-xs mt-2">
+                            30% da meta alcançada
+                        </p>
+
+                    </section>
+
+                    <section class="painel planejamento flex flex-col">
+
+                        <h2 class="titulo-card">
+                            Para este mês
+                        </h2>
+
+                        <p class="text-sm mt-4">
+                            Se guardar R$ 300 neste mês,
+                            você chega a R$ 2.100 na sua reserva.
+                        </p>
+
+                        <button
+                            type="button"
+                            class="botao-plano self-center mt-8"
+                            disabled>
+
+                            Ver meu plano &nbsp; →
+
+                        </button>
+
+                    </section>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
 
 </body>
 

@@ -1,79 +1,337 @@
 
 :root {
-    --cor-fundo: #0f172a;
-    --cor-card: #1e293b;
-    --cor-borda: #334155;
-    --cor-principal: #34d399;
-    --cor-texto: #f8fafc;
+    --fundo: #0c111c;
+    --fundo-menu: #0b111a;
+    --fundo-card: #131925;
+    --fundo-selecionado: #1c2c32;
+    --borda: #222d3b;
+    --texto: #b8c2d0;
+    --verde: #15ffad;
+    --roxo: #6656ed;
 }
 
 body {
-    background-color: var(--cor-fundo);
-    color: var(--cor-texto);
-    font-family: Arial, Helvetica, sans-serif;
     margin: 0;
+    background-color: var(--fundo);
+    color: var(--texto);
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.45;
 }
 
-.logo {
-    width: 44px;
-    height: 44px;
-    background-color: var(--cor-principal);
-    color: var(--cor-fundo);
+/* Menu lateral */
+
+.sidebar {
+    background-color: var(--fundo-menu);
+}
+
+.marca {
+    padding-left: 12px;
+}
+
+.logo-texto {
+    color: var(--verde);
+    font-size: 30px;
+    font-weight: 750;
+    letter-spacing: -1px;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 42px;
+    padding: 10px 14px;
     border-radius: 12px;
+    font-size: 13px;
+}
+
+.menu-item svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: #a6cace;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.menu-item.selecionado {
+    background-color: var(--fundo-selecionado);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.menu-item.selecionado svg {
+    stroke: #ffffff;
+}
+
+/* Perfil */
+
+.perfil {
+    border-top: 1px solid var(--borda);
+    padding: 12px 4px 6px;
+}
+
+.avatar {
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 24px;
-    font-weight: bold;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background-color: var(--fundo-selecionado);
+    color: var(--verde);
+    font-size: 16px;
+    font-weight: 600;
 }
 
-.card {
-    background-color: var(--cor-card);
-    border: 1px solid var(--cor-borda);
-    border-radius: 16px;
+.nome-perfil {
+    font-size: 12px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+/* Cabeçalho */
+
+.cabecalho {
+    border-bottom: 1px solid var(--borda);
+}
+
+.breadcrumb {
+    color: var(--verde);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.titulo-pagina {
+    font-size: 28px;
+    font-weight: 750;
+    letter-spacing: -0.5px;
+}
+
+.seletor-mes {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 190px;
+    padding: 11px 14px;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    background-color: #182434;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.seletor-mes svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: var(--verde);
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.seta-mes {
+    margin-left: auto;
+}
+
+/* Cards financeiros */
+
+.painel {
+    min-width: 0;
+    background-color: var(--fundo-card);
+    border-radius: 15px;
     padding: 20px;
 }
 
-.destaque {
-    background-color: var(--cor-principal);
-    color: var(--cor-fundo);
-    border-color: var(--cor-principal);
+.resumo {
+    min-height: 120px;
+    padding: 18px 20px;
 }
 
-.meta {
-    background-color: var(--cor-fundo);
-    border-radius: 12px;
-    padding: 16px;
+.rotulo {
+    font-size: 11px;
+    font-weight: 700;
 }
+
+.valor-resumo {
+    margin-top: 10px;
+    margin-bottom: 8px;
+    font-size: 28px;
+    font-weight: 750;
+    letter-spacing: -0.5px;
+}
+
+.verde {
+    color: var(--verde);
+}
+
+.titulo-card {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+}
+
+/* Gráfico de distribuição financeira */
+
+.lista-gastos {
+    display: grid;
+    gap: 24px;
+    margin-top: 36px;
+    margin-bottom: 20px;
+}
+
+.linha-gasto {
+    display: grid;
+    grid-template-columns: 104px minmax(0, 1fr) 100px;
+    align-items: center;
+    gap: 14px;
+    font-size: 12px;
+}
+
+.linha-gasto strong {
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Barras de progresso */
 
 progress {
     display: block;
     width: 100%;
-    height: 10px;
     border: none;
-    border-radius: 10px;
-    overflow: hidden;
-    background-color: var(--cor-borda);
     appearance: none;
+    background-color: var(--fundo);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.barra-gasto {
+    height: 15px;
+}
+
+.barra-meta {
+    height: 11px;
 }
 
 progress::-webkit-progress-bar {
-    background-color: var(--cor-borda);
-    border-radius: 10px;
+    background-color: var(--fundo);
+    border-radius: 6px;
 }
 
-progress::-webkit-progress-value {
-    background-color: var(--cor-principal);
-    border-radius: 10px;
+.barra-gasto::-webkit-progress-value {
+    background-color: var(--roxo);
+    border-radius: 6px;
 }
 
-progress::-moz-progress-bar {
-    background-color: var(--cor-principal);
-    border-radius: 10px;
+.barra-gasto::-moz-progress-bar {
+    background-color: var(--roxo);
+    border-radius: 6px;
 }
 
-@media (max-width: 480px) {
-    .card {
+.barra-meta::-webkit-progress-value {
+    background-color: var(--verde);
+    border-radius: 6px;
+}
+
+.barra-meta::-moz-progress-bar {
+    background-color: var(--verde);
+    border-radius: 6px;
+}
+
+/* Objetivo financeiro */
+
+.objetivo {
+    min-height: 161px;
+}
+
+.planejamento {
+    flex: 1;
+    min-height: 178px;
+}
+
+.botao-plano {
+    padding: 11px 28px;
+    background-color: var(--verde);
+    color: #081711;
+    border: none;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* Responsividade */
+
+@media (min-width: 1024px) {
+
+    .grafico {
+        min-height: 356px;
+    }
+
+}
+
+@media (max-width: 1023px) {
+
+    .sidebar {
+        border-bottom: 1px solid var(--borda);
+    }
+
+    .linha-gasto {
+        grid-template-columns: 104px minmax(0, 1fr) 80px;
+    }
+
+}
+
+@media (max-width: 639px) {
+
+    .marca {
+        padding-left: 0;
+    }
+
+    .menu-item {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .titulo-pagina {
+        font-size: 25px;
+    }
+
+    .valor-resumo {
+        font-size: 27px;
+    }
+
+    .painel {
         padding: 16px;
     }
+
+    .seletor-mes {
+        width: 100%;
+    }
+
+    .linha-gasto {
+        grid-template-columns: 78px minmax(0, 1fr) 65px;
+        gap: 8px;
+        font-size: 11px;
+    }
+
+    .lista-gastos {
+        gap: 22px;
+        margin-top: 28px;
+    }
+
+    .barra-gasto {
+        height: 12px;
+    }
+
+    .botao-plano {
+        width: 100%;
+    }
+
 }
