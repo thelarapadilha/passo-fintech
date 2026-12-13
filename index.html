@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Passo | Controle Financeiro</title>
+
+    <link rel="stylesheet" href="tailwind.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="min-h-screen">
+
+    <header class="border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 py-5 flex items-center gap-3">
+
+            <div class="logo">P</div>
+
+            <div>
+                <h1 class="text-2xl font-bold">Passo</h1>
+                <p class="text-sm text-slate-400">
+                    Seu assistente pessoal
+                </p>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-8">
+
+        <!-- Visão geral financeira -->
+
+        <section class="mb-8">
+
+            <p class="text-emerald-400 text-sm mb-2">
+                Controle financeiro
+            </p>
+
+            <h2 class="text-3xl font-bold mb-2">
+                Visão geral
+            </h2>
+
+            <p class="text-slate-400 mb-6">
+                Acompanhe suas finanças em um só lugar.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+
+                <article class="card destaque">
+                    <h3 class="text-sm mb-3">
+                        Saldo disponível
+                    </h3>
+
+                    <p class="text-3xl font-bold">
+                        R$ 2.500,00
+                    </p>
+
+                    <p class="text-sm mt-3">
+                        Saldo do mês
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3 class="text-sm text-slate-400 mb-3">
+                        Receitas
+                    </h3>
+
+                    <p class="text-3xl font-bold text-emerald-400">
+                        R$ 3.000,00
+                    </p>
+
+                    <p class="text-sm text-slate-400 mt-3">
+                        Entradas do mês
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3 class="text-sm text-slate-400 mb-3">
+                        Despesas
+                    </h3>
+
+                    <p class="text-3xl font-bold text-rose-400">
+                        R$ 500,00
+                    </p>
+
+                    <p class="text-sm text-slate-400 mt-3">
+                        Saídas do mês
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+            <!-- Movimentações financeiras -->
+
+            <section class="card lg:col-span-2">
+
+                <h2 class="text-xl font-semibold mb-2">
+                    Últimas movimentações
+                </h2>
+
+                <p class="text-sm text-slate-400 mb-6">
+                    Entradas e saídas recentes.
+                </p>
+
+                <table class="w-full text-left text-sm">
+
+                    <thead>
+                        <tr class="text-slate-400 border-b border-slate-700">
+                            <th scope="col" class="py-3">
+                                Descrição
+                            </th>
+
+                            <th scope="col" class="hidden sm:table-cell py-3">
+                                Categoria
+                            </th>
+
+                            <th scope="col" class="py-3 text-right">
+                                Valor
+                            </th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr class="border-b border-slate-800">
+                            <td class="py-4">
+                                Salário
+
+                                <span class="block sm:hidden text-xs text-slate-400">
+                                    Receita
+                                </span>
+                            </td>
+
+                            <td class="hidden sm:table-cell text-slate-400">
+                                Receita
+                            </td>
+
+                            <td class="text-right text-emerald-400 font-semibold whitespace-nowrap">
+                                + R$ 3.000,00
+                            </td>
+                        </tr>
+
+                        <tr class="border-b border-slate-800">
+                            <td class="py-4">
+                                Supermercado
+
+                                <span class="block sm:hidden text-xs text-slate-400">
+                                    Alimentação
+                                </span>
+                            </td>
+
+                            <td class="hidden sm:table-cell text-slate-400">
+                                Alimentação
+                            </td>
+
+                            <td class="text-right text-rose-400 font-semibold whitespace-nowrap">
+                                - R$ 350,00
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="py-4">
+                                Transporte
+
+                                <span class="block sm:hidden text-xs text-slate-400">
+                                    Mobilidade
+                                </span>
+                            </td>
+
+                            <td class="hidden sm:table-cell text-slate-400">
+                                Mobilidade
+                            </td>
+
+                            <td class="text-right text-rose-400 font-semibold whitespace-nowrap">
+                                - R$ 150,00
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+            <!-- Objetivo financeiro -->
+
+            <section class="card">
+
+                <h2 class="text-xl font-semibold mb-2">
+                    Meu objetivo
+                </h2>
+
+                <p class="text-sm text-slate-400 mb-6">
+                    Acompanhe sua evolução financeira.
+                </p>
+
+                <div class="meta">
+
+                    <span class="text-xs text-emerald-400">
+                        META FINANCEIRA
+                    </span>
+
+                    <h3 class="font-semibold mt-2 mb-4">
+                        Reserva de emergência
+                    </h3>
+
+                    <p class="text-2xl font-bold">
+                        R$ 2.000,00
+                    </p>
+
+                    <p class="text-sm text-slate-400 mb-4">
+                        Meta de R$ 5.000,00
+                    </p>
+
+                    <progress
+                        value="2000"
+                        max="5000"
+                        aria-label="Progresso da reserva de emergência">
+                    </progress>
+
+                    <div class="flex justify-between text-sm mt-2">
+                        <span class="text-slate-400">
+                            Progresso
+                        </span>
+
+                        <span class="text-emerald-400 font-semibold">
+                            40%
+                        </span>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer class="max-w-6xl mx-auto px-4 py-6 text-center text-sm text-slate-400">
+        <p>Passo — Controle financeiro pessoal</p>
+        <p class="text-xs mt-2">Projeto acadêmico FIAP</p>
+    </footer>
+
+</body>
+
+</html>
